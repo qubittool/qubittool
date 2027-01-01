@@ -3,7 +3,7 @@
 # QubitTool Community
 
 [![Website](https://img.shields.io/badge/Website-qubittool.com-blue)](https://qubittool.com)
-[![GitHub issues](https://img.shields.io/github/issues/qubittool/qubittool)](https://github.com/qubittool/qubittool/issues)
+[![GitHub issues](https://img.shields.io/github/issues/qubittool/qubittool)](https://github.com/orgs/qubittool/issues)
 [![License](https://img.shields.io/github/license/qubittool/qubittool)](./LICENSE)
 
 **QubitTool** is a free online toolkit for developers, designed to boost your productivity.
@@ -39,9 +39,9 @@ We believe that developers and creators deserve tools that are not only powerful
 
 We welcome all forms of contribution!
 
-*   **Report a Bug**: If you find a problem, please let us know by creating an [**Issue**](https://github.com/qubittool/qubittool/issues/new?template=bug_report.md). Please be as detailed as possible in your description and include steps to reproduce it.
-*   **Suggest a Feature**: Have a great idea? Share it with us through a [**Feature Request**](https://github.com/qubittool/qubittool/issues/new?template=feature_request.md).
-*   **Join the Discussion**: Head over to the [**Discussions**](https://github.com/qubittool/qubittool/discussions) section to share your experiences, ask questions, or help other users.
+*   **Report a Bug**: If you find a problem, please let us know by creating an [**Issue**](https://github.com/orgs/qubittool/issues/new?template=bug_report.md). Please be as detailed as possible in your description and include steps to reproduce it.
+*   **Suggest a Feature**: Have a great idea? Share it with us through a [**Feature Request**](https://github.com/orgs/qubittool/issues/new?template=feature_request.md).
+*   **Join the Discussion**: Head over to the [**Discussions**](https://github.com/orgs/qubittool/discussions) section to share your experiences, ask questions, or help other users.
 
 ### 🧰 Toolset
 

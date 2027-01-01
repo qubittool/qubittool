@@ -3,7 +3,7 @@
 # QubitTool 社区
 
 [![Website](https://img.shields.io/badge/Website-qubittool.com-blue)](https://qubittool.com)
-[![GitHub issues](https://img.shields.io/github/issues/qubittool/qubittool)](https://github.com/qubittool/qubittool/issues)
+[![GitHub issues](https://img.shields.io/github/issues/qubittool/qubittool)](https://github.com/orgs/qubittool/issues)
 [![License](https://img.shields.io/github/license/qubittool/qubittool)](./LICENSE)
 
 **QubitTool** 是一款为开发者设计的免费在线工具集，旨在提高您的工作效率。
@@ -39,9 +39,9 @@
 
 我们欢迎任何形式的贡献！
 
-*   **报告 Bug**: 如果您在使用中发现了问题，请通过 [**Issues**](https://github.com/qubittool/qubittool/issues/new?template=bug_report.md) 告诉我们。请尽可能详细地描述问题和复现步骤。
-*   **建议新功能**: 有什么好点子吗？请通过 [**Feature Requests**](https://github.com/qubittool/qubittool/issues/new?template=feature_request.md) 与我们分享。
-*   **参与讨论**: 前往 [**Discussions**](https://github.com/qubittool/qubittool/discussions) 板块，分享您的使用心得、提问或帮助其他用户。
+*   **报告 Bug**: 如果您在使用中发现了问题，请通过 [**Issues**](https://github.com/orgs/qubittool/issues/new?template=bug_report.md) 告诉我们。请尽可能详细地描述问题和复现步骤。
+*   **建议新功能**: 有什么好点子吗？请通过 [**Feature Requests**](https://github.com/orgs/qubittool/issues/new?template=feature_request.md) 与我们分享。
+*   **参与讨论**: 前往 [**Discussions**](https://github.com/orgs/qubittool/discussions) 板块，分享您的使用心得、提问或帮助其他用户。
 
 ### 🧰 工具集
 
